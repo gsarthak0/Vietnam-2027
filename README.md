@@ -1,1 +1,2 @@
-# Vietnam-2027
+# Vietnam 2027
+Open index.html in a browser. To publish: create a GitHub repository, upload index.html, then Settings → Pages → Deploy from a branch → main / root → Save. Photos are fetched live from Wikimedia Commons when visible; internet is required and results may be unavailable or imperfect. Source and licence links appear with results. Checklist progress is local to each browser, not synced. No private booking identifiers are included. All domestic schedules and prices are provisional.
